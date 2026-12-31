@@ -1,0 +1,17 @@
+{
+  "name": "طمأنينة — مكتبة التلاوات القرآنية الشاملة",
+  "short_name": "طمأنينة",
+  "description": "مكتبة التلاوات القرآنية الشاملة من إعداد محمد أحمد.",
+  "start_url": "/tamanina-quran/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#07110e",
+  "theme_color": "#07110e",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
